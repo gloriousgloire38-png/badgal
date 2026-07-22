@@ -1,0 +1,1089 @@
+/* =======================================================
+   GOOGLE FONT
+======================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#070b1a,#111827,#1e1b4b);
+
+    color:#fff;
+
+    position:relative;
+
+}
+
+/* =======================================================
+   BACKGROUND
+======================================================= */
+
+.background{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-2;
+
+}
+
+.background span{
+
+    position:absolute;
+
+    display:block;
+
+    width:18px;
+    height:18px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    animation:float 18s linear infinite;
+
+}
+
+/* positions */
+
+.background span:nth-child(1){
+
+    left:10%;
+    animation-delay:0s;
+
+}
+
+.background span:nth-child(2){
+
+    left:35%;
+    animation-delay:5s;
+
+}
+
+.background span:nth-child(3){
+
+    left:60%;
+    animation-delay:2s;
+
+}
+
+.background span:nth-child(4){
+
+    left:82%;
+    animation-delay:7s;
+
+}
+
+.background span:nth-child(5){
+
+    left:92%;
+    animation-delay:4s;
+
+}
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(110vh) scale(.2);
+        opacity:0;
+
+    }
+
+    30%{
+
+        opacity:.6;
+
+    }
+
+    to{
+
+        transform:translateY(-20vh) scale(1.2);
+        opacity:0;
+
+    }
+
+}
+
+/* =======================================================
+   HERO
+======================================================= */
+
+.hero,
+.page2,
+.page3,
+.success{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:80px;
+
+    position:absolute;
+
+    inset:0;
+
+    transition:.8s;
+
+}
+
+/* =======================================================
+   CONTENT
+======================================================= */
+
+.content{
+
+    width:50%;
+    max-width:620px;
+
+    z-index:2;
+
+}
+
+.hello{
+
+    color:#ff80bf;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+    letter-spacing:1px;
+
+}
+
+h1{
+
+    font-size:65px;
+    line-height:75px;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+h1 span{
+
+    color:#ff4da6;
+
+}
+
+h2{
+
+    font-size:38px;
+
+    color:#f9a8d4;
+
+    margin-bottom:30px;
+
+}
+
+.description,
+.page2 p,
+.success p{
+
+    font-size:18px;
+
+    color:#ddd;
+
+    line-height:33px;
+
+}
+
+/* =======================================================
+   GLASS EFFECT
+======================================================= */
+
+.content{
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/* =======================================================
+   PHOTO
+======================================================= */
+
+.image-container{
+
+    position:absolute;
+
+    right:4%;
+    bottom:0;
+
+    width:42%;
+
+    height:100%;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:center;
+
+}
+
+.hero-image{
+
+    height:92vh;
+
+    object-fit:contain;
+
+    filter:
+
+    drop-shadow(0 0 30px rgba(255,80,160,.4));
+
+    animation:levitation 5s ease-in-out infinite;
+
+    user-select:none;
+    pointer-events:none;
+
+}
+
+@keyframes levitation{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =======================================================
+   HIDDEN PAGE
+======================================================= */
+
+.hidden{
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transform:translateX(100px);
+
+}
+
+/* =======================================================
+   ACTIVE PAGE
+======================================================= */
+
+.hero{
+
+    opacity:1;
+
+    transform:translateX(0);
+
+}
+
+/*======================================================
+            BOUTONS
+======================================================*/
+
+button{
+
+    margin-top:35px;
+
+    border:none;
+    outline:none;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    font-size:18px;
+    font-weight:600;
+
+}
+
+/*============================
+        Bouton principal
+=============================*/
+
+#nextBtn,
+#questionBtn{
+
+    padding:18px 45px;
+
+    border-radius:60px;
+
+    color:white;
+
+    background:linear-gradient(135deg,#ff4d94,#ff6ec7);
+
+    box-shadow:
+    0 10px 30px rgba(255,77,148,.45);
+
+}
+
+#nextBtn:hover,
+#questionBtn:hover{
+
+    transform:translateY(-6px) scale(1.03);
+
+    box-shadow:
+    0 18px 40px rgba(255,77,148,.65);
+
+}
+
+/*============================
+      Question Finale
+=============================*/
+
+.question{
+
+    width:100%;
+    max-width:900px;
+
+    text-align:center;
+
+    margin:auto;
+
+}
+
+.question h1{
+
+    color:#ff7bbd;
+
+}
+
+.question h2{
+
+    margin-top:20px;
+
+    margin-bottom:50px;
+
+    font-size:48px;
+
+    color:white;
+
+}
+
+/*============================
+        Conteneur boutons
+=============================*/
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    margin-top:20px;
+
+}
+
+/*============================
+        Bouton OUI
+=============================*/
+
+#yes{
+
+    width:180px;
+
+    height:70px;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#ff4d94,#ff8cc8);
+
+    color:white;
+
+    font-size:22px;
+
+    box-shadow:
+    0 12px 35px rgba(255,0,120,.45);
+
+}
+
+#yes:hover{
+
+    transform:scale(1.12);
+
+    box-shadow:
+    0 20px 45px rgba(255,0,120,.7);
+
+}
+
+/*============================
+        Bouton NON
+=============================*/
+
+#no{
+
+    width:180px;
+
+    height:70px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#ff4d94;
+
+    font-size:22px;
+
+    position:relative;
+
+    transition:.18s;
+
+    box-shadow:
+    0 10px 25px rgba(255,255,255,.25);
+
+}
+
+#no:hover{
+
+    background:#ffe6f2;
+
+}
+
+/*======================================================
+            SUCCESS
+======================================================*/
+
+.success{
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.success .content{
+
+    text-align:center;
+
+    max-width:750px;
+
+}
+
+.success h1{
+
+    font-size:70px;
+
+    color:#ff80bf;
+
+    margin-bottom:30px;
+
+}
+
+.success p{
+
+    font-size:24px;
+
+    line-height:45px;
+
+}
+
+/*======================================================
+            APPARITION
+======================================================*/
+
+.content>*{
+
+    opacity:0;
+
+    transform:translateY(35px);
+
+    animation:fadeUp .9s forwards;
+
+}
+
+.content>*:nth-child(1){
+
+    animation-delay:.2s;
+
+}
+
+.content>*:nth-child(2){
+
+    animation-delay:.4s;
+
+}
+
+.content>*:nth-child(3){
+
+    animation-delay:.6s;
+
+}
+
+.content>*:nth-child(4){
+
+    animation-delay:.8s;
+
+}
+
+.content>*:nth-child(5){
+
+    animation-delay:1s;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*======================================================
+        LUEUR ROSE
+======================================================*/
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:#ff4d94;
+
+    filter:blur(220px);
+
+    opacity:.18;
+
+    left:-120px;
+
+    top:-120px;
+
+    z-index:-3;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+
+    height:400px;
+
+    border-radius:50%;
+
+    background:#8b5cf6;
+
+    filter:blur(180px);
+
+    opacity:.18;
+
+    right:-120px;
+
+    bottom:-120px;
+
+    z-index:-3;
+
+}
+
+/*======================================================
+        PETITS COEURS
+======================================================*/
+
+.heart{
+
+    position:absolute;
+
+    color:#ff6fae;
+
+    font-size:18px;
+
+    pointer-events:none;
+
+    animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        transform:translateY(0) scale(.5);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-120vh) rotate(360deg) scale(1.4);
+
+        opacity:0;
+
+    }
+
+}
+
+/*======================================================
+                TRANSITIONS DES PAGES
+======================================================*/
+
+.hero,
+.page2,
+.page3,
+.success{
+
+    transition:
+    opacity .8s ease,
+    transform .8s ease;
+
+}
+
+.hero.active,
+.page2.active,
+.page3.active,
+.success.active{
+
+    opacity:1;
+    pointer-events:auto;
+    transform:translateX(0);
+
+}
+
+.hero.hidden,
+.page2.hidden,
+.page3.hidden,
+.success.hidden{
+
+    opacity:0;
+    pointer-events:none;
+    transform:translateX(80px);
+
+}
+
+/*======================================================
+            SCROLLBAR
+======================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0b1020;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff5ea8;
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#ff7cbc;
+
+}
+
+/*======================================================
+            SELECTION
+======================================================*/
+
+::selection{
+
+    background:#ff5ea8;
+    color:white;
+
+}
+
+/*======================================================
+            LIENS
+======================================================*/
+
+a{
+
+    text-decoration:none;
+    color:inherit;
+
+}
+
+/*======================================================
+        PETIT EFFET SUR LES TITRES
+======================================================*/
+
+h1{
+
+    text-shadow:
+    0 0 15px rgba(255,110,199,.25);
+
+}
+
+.question h2{
+
+    animation:pulse 2.5s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.03);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*======================================================
+            ICONE COEUR
+======================================================*/
+
+.hello i{
+
+    color:#ff4d94;
+
+    animation:heartbeat 1.5s infinite;
+
+}
+
+@keyframes heartbeat{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    25%{
+
+        transform:scale(1.25);
+
+    }
+
+    40%{
+
+        transform:scale(.95);
+
+    }
+
+    60%{
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*======================================================
+            IMAGE
+======================================================*/
+
+.hero-image{
+
+    transition:.5s;
+
+}
+
+.hero-image:hover{
+
+    transform:scale(1.03);
+
+}
+
+/*======================================================
+            GLASS HOVER
+======================================================*/
+
+.content{
+
+    transition:.4s;
+
+}
+
+.content:hover{
+
+    border-color:rgba(255,255,255,.18);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45);
+
+}
+
+/*======================================================
+            RESPONSIVE TABLETTE
+======================================================*/
+
+@media(max-width:1100px){
+
+.hero,
+.page2,
+.page3,
+.success{
+
+    padding:50px;
+
+}
+
+.content{
+
+    width:60%;
+
+}
+
+.hero-image{
+
+    height:75vh;
+
+}
+
+h1{
+
+    font-size:50px;
+    line-height:60px;
+
+}
+
+.question h2{
+
+    font-size:38px;
+
+}
+
+}
+
+/*======================================================
+            RESPONSIVE MOBILE
+======================================================*/
+
+@media(max-width:850px){
+
+body{
+
+    overflow:auto;
+
+}
+
+.hero,
+.page2,
+.page3,
+.success{
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:40px 25px;
+
+}
+
+.content{
+
+    width:100%;
+    max-width:100%;
+
+    margin-top:30px;
+
+}
+
+.image-container{
+
+    position:relative;
+
+    width:100%;
+
+    height:auto;
+
+    right:auto;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+.hero-image{
+
+    height:340px;
+
+}
+
+h1{
+
+    font-size:42px;
+    line-height:50px;
+
+}
+
+h2{
+
+    font-size:28px;
+
+}
+
+.description,
+.page2 p,
+.success p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+#yes,
+#no{
+
+    width:220px;
+
+}
+
+}
+
+/*======================================================
+            PETIT MOBILE
+======================================================*/
+
+@media(max-width:500px){
+
+.hero-image{
+
+    height:260px;
+
+}
+
+h1{
+
+    font-size:34px;
+    line-height:42px;
+
+}
+
+h2{
+
+    font-size:24px;
+
+}
+
+.description,
+.page2 p,
+.success p{
+
+    font-size:16px;
+
+}
+
+#nextBtn,
+#questionBtn{
+
+    width:100%;
+
+}
+
+#yes,
+#no{
+
+    width:100%;
+
+}
+
+}
+
+/*======================================================
+            FIN
+======================================================*/
